@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Recipe Finder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Simple Recipe Finder</h1>
+      <p>Finde dein Lieblingsrezept</p>
+    </header>
+
+    <!-- Suchformular -->
+    <section class="search-section">
+      <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Rezept suchen..." autocomplete="off" />
+        <button type="submit">Suchen</button>
+      </form>
+
+      <div class="category-buttons">
+        <button class="filter-btn" data-category="Alle">Alle</button>
+        <button class="filter-btn" data-category="Vorspeise">Vorspeise</button>
+        <button class="filter-btn" data-category="Hauptgericht">Hauptgericht</button>
+        <button class="filter-btn" data-category="Dessert">Dessert</button>
+        <button id="favoritesFilter">❤️ Favoriten</button>
+      </div>
+    </section>
+
+    <!-- Ergebnisse -->
+    <section id="resultsSection" class="results-section">
+      <h2>Rezepte</h2>
+      <div id="resultsContainer" class="results-container"></div>
+      <p id="noResults" class="no-results hidden">Kein Rezept gefunden.</p>
+    </section>
+
+    <!-- Detailansicht -->
+    <aside id="detailSidebar" class="detail-sidebar hidden">
+      <button id="closeDetail" class="close-detail">×</button>
+      <div class="detail-content">
+        <img id="detailImage" src="" alt="" class="detail-image" />
+        <div class="detail-info">
+          <div class="detail-header">
+            <h2 id="detailName"></h2>
+            <button id="detailFavoriteBtn" class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <p id="detailCategory" class="detail-category"></p>
+          <h3>Zutaten</h3>
+          <ul id="detailIngredients"></ul>
+          <h3>Zubereitung</h3>
+          <p id="detailInstructions"></p>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

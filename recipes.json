@@ -1,0 +1,257 @@
+[
+  {
+    "id": 1,
+    "name": "Spaghetti Carbonara",
+    "category": "Hauptgericht",
+    "image": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400",
+    "ingredients": [
+      "400g Spaghetti",
+      "200g Speck oder Pancetta",
+      "4 Eigelb",
+      "100g Parmesan gerieben",
+      "2 Knoblauchzehen",
+      "Salz und Pfeffer",
+      "Olivenöl"
+    ],
+    "instructions": "1. Spaghetti in Salzwasser al dente kochen. 2. Speck in Würfel schneiden und in einer Pfanne knusprig braten. Knoblauch dazugeben. 3. Eigelb mit Parmesan verquirlen. 4. Nudeln abgießen, etwas Nudelwasser aufbewahren. 5. Nudeln zur Speck-Pfanne geben, vom Herd nehmen. 6. Ei-Käse-Mischung unterrühren, bei Bedarf Nudelwasser hinzufügen. 7. Mit Pfeffer würzen und servieren."
+  },
+  {
+    "id": 2,
+    "name": "Caprese Salat",
+    "category": "Vorspeise",
+    "image": "https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?w=400",
+    "ingredients": [
+      "3 große Tomaten",
+      "250g Mozzarella",
+      "Frisches Basilikum",
+      "3 EL Olivenöl",
+      "2 EL Balsamico",
+      "Salz und Pfeffer"
+    ],
+    "instructions": "1. Tomaten und Mozzarella in Scheiben schneiden. 2. Abwechselnd auf einem Teller anrichten. 3. Basilikumblätter dazwischen legen. 4. Mit Olivenöl und Balsamico beträufeln. 5. Mit Salz und Pfeffer würzen. 6. 10 Minuten ziehen lassen und servieren."
+  },
+  {
+    "id": 3,
+    "name": "Schokoladenkuchen",
+    "category": "Dessert",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400",
+    "ingredients": [
+      "200g dunkle Schokolade",
+      "150g Butter",
+      "200g Zucker",
+      "4 Eier",
+      "100g Mehl",
+      "1 TL Backpulver",
+      "50g Kakaopulver",
+      "1 Prise Salz"
+    ],
+    "instructions": "1. Backofen auf 180°C vorheizen. 2. Schokolade und Butter im Wasserbad schmelzen. 3. Zucker und Eier schaumig schlagen. 4. Schokoladenmischung unterrühren. 5. Mehl, Backpulver, Kakao und Salz mischen und unterheben. 6. In gefettete Form geben. 7. 25-30 Minuten backen. 8. Auskühlen lassen und servieren."
+  },
+  {
+    "id": 4,
+    "name": "Caesar Salad",
+    "category": "Vorspeise",
+    "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=400",
+    "ingredients": [
+      "2 Römersalat Köpfe",
+      "150g Hähnchenbrust",
+      "100g Parmesan",
+      "Croutons",
+      "4 EL Mayonnaise",
+      "2 EL Zitronensaft",
+      "1 Knoblauchzehe",
+      "4 Sardellen",
+      "Olivenöl"
+    ],
+    "instructions": "1. Hähnchenbrust braten und in Streifen schneiden. 2. Salat waschen und in mundgerechte Stücke reißen. 3. Für das Dressing: Mayonnaise, Zitronensaft, gepressten Knoblauch, gehackte Sardellen und etwas Olivenöl vermischen. 4. Salat mit Dressing mischen. 5. Mit Hähnchen, Parmesan und Croutons garnieren."
+  },
+  {
+    "id": 5,
+    "name": "Hühnersuppe",
+    "category": "Hauptgericht",
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400",
+    "ingredients": [
+      "1 Suppenhuhn",
+      "2 Karotten",
+      "1 Stange Sellerie",
+      "1 Zwiebel",
+      "2 Lorbeerblätter",
+      "200g Nudeln",
+      "Petersilie",
+      "Salz und Pfeffer"
+    ],
+    "instructions": "1. Huhn waschen und in großen Topf geben. 2. Mit Wasser bedecken, Lorbeerblätter hinzufügen. 3. 1,5 Stunden köcheln lassen. 4. Huhn herausnehmen, Fleisch ablösen. 5. Gemüse würfeln und in Brühe garen. 6. Nudeln kochen. 7. Hühnerfleisch, Nudeln und gehackte Petersilie zur Suppe geben. 8. Mit Salz und Pfeffer abschmecken."
+  },
+  {
+    "id": 6,
+    "name": "Tiramisu",
+    "category": "Dessert",
+    "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400",
+    "ingredients": [
+      "500g Mascarpone",
+      "4 Eier",
+      "100g Zucker",
+      "300ml starker Espresso",
+      "3 EL Amaretto",
+      "200g Löffelbiskuits",
+      "Kakaopulver zum Bestäuben"
+    ],
+    "instructions": "1. Eigelb mit Zucker schaumig schlagen. 2. Mascarpone unterrühren. 3. Eiweiß steif schlagen und unterheben. 4. Espresso mit Amaretto mischen und abkühlen lassen. 5. Löffelbiskuits kurz in Espresso tauchen. 6. Schichtweise in Form legen: Biskuits, dann Creme. 7. Mindestens 4 Stunden kühlen. 8. Vor dem Servieren mit Kakao bestäuben."
+  },
+  {
+    "id": 7,
+    "name": "Guacamole",
+    "category": "Vorspeise",
+    "image": "https://images.unsplash.com/photo-1601513445506-2ab0d4fb4229?w=400",
+    "ingredients": [
+      "3 reife Avocados",
+      "1 Tomate",
+      "1 kleine Zwiebel",
+      "1 Limette",
+      "1 Knoblauchzehe",
+      "Frischer Koriander",
+      "Salz und Pfeffer",
+      "Optional: 1 Jalapeño"
+    ],
+    "instructions": "1. Avocados halbieren, Kern entfernen und das Fruchtfleisch in eine Schüssel geben. 2. Mit einer Gabel grob zerdrücken. 3. Tomate und Zwiebel fein würfeln. 4. Knoblauch pressen, Koriander hacken. 5. Alles zur Avocado geben. 6. Limettensaft hinzufügen. 7. Mit Salz und Pfeffer würzen. 8. Mit Tortilla-Chips servieren."
+  },
+  {
+    "id": 8,
+    "name": "Rinderbraten",
+    "category": "Hauptgericht",
+    "image": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400",
+    "ingredients": [
+      "1,5kg Rinderbraten",
+      "2 Zwiebeln",
+      "3 Karotten",
+      "2 EL Tomatenmark",
+      "500ml Rotwein",
+      "500ml Rinderbrühe",
+      "2 Lorbeerblätter",
+      "Thymian",
+      "Salz und Pfeffer",
+      "Öl zum Anbraten"
+    ],
+    "instructions": "1. Fleisch mit Salz und Pfeffer würzen, von allen Seiten scharf anbraten. 2. Fleisch herausnehmen. 3. Zwiebeln und Karotten würfeln, im Bratfett anrösten. 4. Tomatenmark dazugeben, kurz mitrösten. 5. Mit Rotwein ablöschen. 6. Brühe, Lorbeer und Thymian hinzufügen. 7. Fleisch zurück in den Topf geben. 8. Bei 160°C im Ofen 2,5 Stunden schmoren. 9. Fleisch ruhen lassen, Sauce durch ein Sieb streichen."
+  },
+  {
+    "id": 9,
+    "name": "Pfannkuchen",
+    "category": "Dessert",
+    "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400",
+    "ingredients": [
+      "250g Mehl",
+      "500ml Milch",
+      "3 Eier",
+      "1 Prise Salz",
+      "2 EL Zucker",
+      "Butter zum Braten",
+      "Puderzucker zum Bestäuben"
+    ],
+    "instructions": "1. Mehl, Milch, Eier, Salz und Zucker zu einem glatten Teig verrühren. 2. 30 Minuten quellen lassen. 3. Butter in einer Pfanne erhitzen. 4. Eine Kelle Teig in die Pfanne geben, schwenken. 5. Von beiden Seiten goldbraun backen. 6. Mit Puderzucker bestäuben. 7. Mit Apfelmus oder Marmelade servieren."
+  },
+  {
+    "id": 10,
+    "name": "Ratatouille",
+    "category": "Hauptgericht",
+    "image": "https://www.onceuponachef.com/images/2024/05/ratatouille.jpg",
+    "ingredients": [
+      "2 Auberginen",
+      "2 Zucchini",
+      "3 Paprika",
+      "4 Tomaten",
+      "2 Zwiebeln",
+      "4 Knoblauchzehen",
+      "Thymian und Rosmarin",
+      "Olivenöl",
+      "Salz und Pfeffer"
+    ],
+    "instructions": "1. Gemüse in gleichmäßige Würfel schneiden. 2. Zwiebeln und Knoblauch in Olivenöl anbraten. 3. Auberginen dazugeben, 5 Minuten braten. 4. Paprika hinzufügen, weitere 5 Minuten. 5. Zucchini und Tomaten dazugeben. 6. Kräuter hinzufügen, würzen. 7. Bei mittlerer Hitze 20-30 Minuten schmoren. 8. Gelegentlich umrühren. 9. Mit Baguette servieren."
+  },
+  {
+    "id": 11,
+    "name": "Bruschetta",
+    "category": "Vorspeise",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxABUhfuME7Lr1CXLjtDnaJ6jCqLPXTbkah9AZtHfWJcdlW1GL5I4NWl3CCCrMz7qSsPfduW4kuEuIDxbzQuskOxucJsr_osRayeJbVe7WtUyLEOWPkzc1zr2IwHDfYPtx0c8H65EESXv1WQmQdTigOKvrAZVN9qy54qfVr6uIxkvFfeAxjWAslyAmsA/s1800/Bruschetta%20with%20toasts.jpeg",
+    "ingredients": [
+      "1 Baguette",
+      "4 Tomaten",
+      "2 Knoblauchzehen",
+      "Frisches Basilikum",
+      "4 EL Olivenöl",
+      "1 EL Balsamico",
+      "Salz und Pfeffer"
+    ],
+    "instructions": "1. Baguette in Scheiben schneiden und rösten. 2. Tomaten würfeln, Basilikum hacken. 3. Tomaten mit Olivenöl, Balsamico, Salz und Pfeffer mischen. 4. Knoblauchzehen halbieren, Brotscheiben damit einreiben. 5. Tomatenmischung auf Brotscheiben verteilen. 6. Mit Basilikum garnieren und sofort servieren."
+  },
+  {
+    "id": 12,
+    "name": "Lasagne",
+    "category": "Hauptgericht",
+    "image": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400",
+    "ingredients": [
+      "500g Rinderhackfleisch",
+      "1 Zwiebel",
+      "2 Knoblauchzehen",
+      "800g Tomaten aus der Dose",
+      "250g Lasagneplatten",
+      "500ml Béchamelsauce",
+      "150g geriebener Käse",
+      "Oregano und Basilikum",
+      "Olivenöl, Salz, Pfeffer"
+    ],
+    "instructions": "1. Zwiebel und Knoblauch würfeln, in Öl anbraten. 2. Hackfleisch dazugeben, krümelig braten. 3. Tomaten und Kräuter hinzufügen, 20 Minuten köcheln. 4. Auflaufform einfetten. 5. Schichten: Bolognese, Lasagneplatten, Béchamel. 6. Wiederholen, mit Béchamel und Käse abschließen. 7. Bei 180°C 35-40 Minuten backen. 8. 10 Minuten ruhen lassen vor dem Servieren."
+  },
+  {
+    "id": 13,
+    "name": "Apfelstrudel",
+    "category": "Dessert",
+    "image": "https://images.unsplash.com/photo-1568571780765-9276ac8b75a2?w=400",
+    "ingredients": [
+      "1 Packung Strudelteig",
+      "1kg Äpfel",
+      "100g Rosinen",
+      "100g Semmelbrösel",
+      "100g Zucker",
+      "2 TL Zimt",
+      "50g Butter",
+      "Puderzucker"
+    ],
+    "instructions": "1. Äpfel schälen und in Scheiben schneiden. 2. Mit Zucker, Zimt und Rosinen mischen. 3. Semmelbrösel in Butter rösten. 4. Strudelteig ausbreiten, mit Brösel bestreuen. 5. Apfelmischung darauf verteilen. 6. Aufrollen und auf Backblech legen. 7. Mit zerlassener Butter bestreichen. 8. Bei 180°C 40 Minuten backen. 9. Mit Puderzucker bestäuben."
+  },
+  {
+    "id": 14,
+    "name": "Tomatensuppe",
+    "category": "Vorspeise",
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400",
+    "ingredients": [
+      "1kg reife Tomaten",
+      "2 Zwiebeln",
+      "2 Knoblauchzehen",
+      "1 Liter Gemüsebrühe",
+      "100ml Sahne",
+      "Frisches Basilikum",
+      "Olivenöl",
+      "Salz, Pfeffer, Zucker"
+    ],
+    "instructions": "1. Tomaten überbrühen, häuten und würfeln. 2. Zwiebeln und Knoblauch in Olivenöl glasig dünsten. 3. Tomaten hinzufügen, 5 Minuten anbraten. 4. Mit Brühe aufgießen, 20 Minuten köcheln. 5. Suppe pürieren. 6. Sahne unterrühren. 7. Mit Salz, Pfeffer und einer Prise Zucker abschmecken. 8. Mit Basilikum garnieren."
+  },
+  {
+    "id": 15,
+    "name": "Chili con Carne",
+    "category": "Hauptgericht",
+    "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=400",
+    "ingredients": [
+      "500g Rinderhackfleisch",
+      "2 Dosen Kidneybohnen",
+      "800g Tomaten aus der Dose",
+      "2 Zwiebeln",
+      "2 Paprika",
+      "3 Knoblauchzehen",
+      "2 EL Tomatenmark",
+      "Chilipulver, Kreuzkümmel",
+      "Salz und Pfeffer"
+    ],
+    "instructions": "1. Zwiebeln, Paprika und Knoblauch würfeln. 2. In Öl anbraten. 3. Hackfleisch dazugeben, krümelig braten. 4. Tomatenmark unterrühren. 5. Tomaten und Gewürze hinzufügen. 6. 30 Minuten köcheln lassen. 7. Kidneybohnen abtropfen lassen und unterrühren. 8. Weitere 10 Minuten köcheln. 9. Mit Reis oder Brot servieren."
+  }
+]
